@@ -1,0 +1,26 @@
+{
+  "name": "nickza",
+  "version": "1.0.0",
+  "description": "a website to practice your english speaking skills",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "english",
+    "speaking",
+    "practice"
+  ],
+  "author": "nandhini",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@google/genai": "^2.19.0",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1"
+  },
+  "devDependencies": {
+    "@types/tape": "^5.8.1",
+    "tape": "^5.10.2"
+  }
+}
